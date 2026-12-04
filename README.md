@@ -97,7 +97,6 @@
       <img src="https://img.shields.io/badge/DOTween-1B1B1B?style=flat-square&logoColor=white">
       <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=GoogleMaps&logoColor=white">
       <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=JUnit5&logoColor=white">
-      <img src="https://img.shields.io/badge/CodeRabbit-FF570A?style=flat-square&logo=coderabbit&logoColor=white">
       <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white">
     </td>
   </tr>
